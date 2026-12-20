@@ -128,18 +128,37 @@
               <ul class="ticks">
                 <li>Multiple pods and containers in one stream</li>
                 <li>Level counts you can click: errors, warnings, info, debug</li>
-                <li>Compact, Expanded and YAML layouts for JSON lines, with foldable fields</li>
+                <li><b>Log formatting</b> — Compact, Expanded and YAML layouts turn JSON lines into aligned, foldable fields</li>
                 <li>Search with plain text or regex; wrap, timestamps, pause, clear and download</li>
                 <li>Logs from the previous container after a crash</li>
               </ul>
             </div>
             <figure class="shot">
               <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-              <img loading="lazy" src="assets/img/logs.jpg" width="1280" height="800" alt="Log viewer docked under the pods table, with error and warning counts and JSON log lines" />
+              <img loading="lazy" src="assets/img/logs-expanded.jpg" width="1280" height="800" alt="Log viewer in the Expanded layout: each JSON log line shown as aligned fields such as method, path, status and latency, with error and warning counts above" />
             </figure>
           </article>
 
           <article class="row row-flip">
+            <div class="row-text">
+              <p class="eyebrow">Shell and files</p>
+              <h2>Get inside the container</h2>
+              <p>Open a terminal or browse the filesystem of any container, without remembering the pod name or the exec syntax.</p>
+              <ul class="ticks">
+                <li><b>Shell</b> — a real terminal with bash → sh fallback, resize, container picker and reconnect</li>
+                <li><b>File browser</b> — breadcrumbs, filter, hidden files, sizes, modes and owners</li>
+                <li>Preview and edit text files in place</li>
+                <li>Upload by button or drag and drop; download files or whole folders</li>
+                <li><b>Debug container</b> — attach a toolbox to pods whose image has no shell</li>
+              </ul>
+            </div>
+            <figure class="shot">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/img/files.jpg" width="1280" height="800" alt="File browser docked under the pods table, listing a container's /app folder with sizes, modified dates, modes and owners, and Folder and Upload buttons" />
+            </figure>
+          </article>
+
+          <article class="row">
             <div class="row-text">
               <p class="eyebrow">YAML and actions</p>
               <h2>Change things without leaving the app</h2>
@@ -155,6 +174,42 @@
             <figure class="shot">
               <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
               <img loading="lazy" src="assets/img/yaml.jpg" width="1280" height="800" alt="YAML tab of a pod with Edit, Copy and Download buttons" />
+            </figure>
+          </article>
+
+          <article class="row row-flip">
+            <div class="row-text">
+              <p class="eyebrow">Port forward</p>
+              <h2>Reach a pod from localhost in two clicks</h2>
+              <p>Pick the port, optionally a local port, and go. K8sDesk keeps the forward running and lists it where you can stop or restart it.</p>
+              <ul class="ticks">
+                <li>Forward pods, services and workloads</li>
+                <li>Open the forward in your browser over HTTP or HTTPS</li>
+                <li>Forward every service in a namespace in one go</li>
+                <li>A Port Forwards page with everything that's running</li>
+              </ul>
+            </div>
+            <figure class="shot">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/img/port-forward.jpg" width="1280" height="800" alt="Port forward dialog with direction localhost to pod, a pod port picker, a local port field and an Open in browser switch" />
+            </figure>
+          </article>
+
+          <article class="row">
+            <div class="row-text">
+              <p class="eyebrow">mirrord and Telepresence</p>
+              <h2>Send cluster traffic to the code on your laptop</h2>
+              <p>Flip the direction and requests that reach the pod go to your own app on localhost — run it from your IDE, with a debugger attached.</p>
+              <ul class="ticks">
+                <li>Works with <b>mirrord</b> or <b>Telepresence</b>, whichever you have installed</li>
+                <li><b>Steal</b> the traffic, or <b>Mirror</b> a copy and leave the pod serving</li>
+                <li>Start from a pod, deployment, statefulset or service</li>
+                <li>Sessions page with the exact command, live output, and one-click restart</li>
+              </ul>
+            </div>
+            <figure class="shot">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/img/mirrord.jpg" width="1280" height="800" alt="Send cluster traffic to localhost dialog with a mirrord or Telepresence choice, pod port, local port and Steal or Mirror modes" />
             </figure>
           </article>
         </div>
