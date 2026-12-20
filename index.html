@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>K8sDesk — the Kubernetes desktop client for Mac</title>
+    <meta name="description" content="K8sDesk is a fast, native Kubernetes client for Mac. See what needs attention, read logs, open shells, edit YAML and ask an AI assistant — across all your clusters." />
+    <meta property="og:title" content="K8sDesk — the Kubernetes desktop client for Mac" />
+    <meta property="og:description" content="See what needs attention, read logs, open shells, edit YAML and ask an AI assistant — across all your clusters." />
+    <meta property="og:image" content="https://k8sdesk.github.io/assets/img/overview.jpg" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap nav-in">
+        <a class="brand" href="#top" aria-label="K8sDesk home">
+          <img src="assets/icon.svg" width="30" height="30" alt="" />
+          <span>K8sDesk</span>
+        </a>
+        <nav class="nav-links" aria-label="Sections">
+          <a href="#features">Features</a>
+          <a href="#assistant">AI assistant</a>
+          <a href="#everything">Everything</a>
+          <a href="#plans">Plans</a>
+          <a href="https://github.com/k8sdesk/k8sdesk/issues">Issues</a>
+        </nav>
+        <a class="btn btn-ink btn-sm" data-download href="https://github.com/k8sdesk/k8sdesk/releases/latest/download/K8sDesk_universal.dmg">Download</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="wrap">
+          <p class="eyebrow">Kubernetes desktop client for Mac</p>
+          <h1>See what's wrong in your cluster.<br />Fix it from the same window.</h1>
+          <p class="lede">
+            K8sDesk opens the clusters in your kubeconfig and points straight at what needs attention — then gives you logs, a shell,
+            YAML and an AI assistant to deal with it. Native, fast, and nothing to install in the cluster.
+          </p>
+          <div class="cta">
+            <a class="btn btn-ink" data-download href="https://github.com/k8sdesk/k8sdesk/releases/latest/download/K8sDesk_universal.dmg">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7.500 10.500 12 15l4.500-4.500"/><path d="M5 19h14"/></svg>
+              Download for Mac
+            </a>
+            <a class="btn btn-ghost" href="#features">See what it does</a>
+          </div>
+          <p class="meta"><span data-version>Latest release</span> · Apple Silicon and Intel · macOS 11 or later · Free during early access</p>
+
+          <figure class="shot shot-hero">
+            <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="assets/img/overview.jpg" width="1280" height="800" alt="K8sDesk overview of a production cluster: nodes ready, pods healthy, a Needs attention list with a crash-looping pod, capacity bars and restart hotspots" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Facts -->
+      <section class="facts">
+        <div class="wrap facts-in">
+          <div>
+            <h3>Your kubeconfig, as is</h3>
+            <p>EKS, GKE, AKS, k3s, kind, minikube. Tokens, client certificates and sign-in helpers like <code>aws</code>, <code>gke-gcloud-auth-plugin</code> and <code>kubelogin</code> work the way they do in kubectl.</p>
+          </div>
+          <div>
+            <h3>Nothing in the cluster</h3>
+            <p>No agent, no operator, no account. K8sDesk talks to the Kubernetes API from your Mac and needs only the permissions you already have.</p>
+          </div>
+          <div>
+            <h3>Credentials stay local</h3>
+            <p>Your kubeconfig never leaves your machine. K8sDesk stores no API keys, and redacts Secret values before an AI assistant sees them.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature rows -->
+      <section id="features" class="rows">
+        <div class="wrap">
+          <article class="row">
+            <div class="row-text">
+              <p class="eyebrow">Overview</p>
+              <h2>Opens on the problems, not on a list of 400 pods</h2>
+              <p>The overview reads the whole cluster and sorts out what deserves a look: crashing containers, pods about to be OOM-killed, degraded workloads, nodes under pressure.</p>
+              <ul class="ticks">
+                <li><b>Needs attention</b> — each item with its reason in plain words</li>
+                <li><b>Capacity</b> — CPU and memory used, requested and limits against what's allocatable</li>
+                <li><b>Restart hotspots</b> and <b>recent changes</b> from the last 24 hours</li>
+                <li><b>Config hygiene</b> — missing requests, missing limits, mutable image tags</li>
+                <li><b>Only issues</b> switch to hide everything healthy, on any page</li>
+              </ul>
+            </div>
+            <figure class="shot">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/img/overview-dark.jpg" width="1280" height="800" alt="Overview in the dark theme, listing nodes with memory pressure, a crash-looping pod, an OOM risk and degraded workloads" />
+            </figure>
+          </article>
+
+          <article class="row row-flip">
+            <div class="row-text">
+              <p class="eyebrow">Resources</p>
+              <h2>Every kind, with its health in view</h2>
+              <p>Workloads, networking, config, storage, RBAC, custom resources and Helm releases — in fast tables you can filter by name, label or namespace.</p>
+              <ul class="ticks">
+                <li>Filter like <code>app=checkout ns:payments</code>, or by Healthy / Warning / Error</li>
+                <li>Live CPU and memory per pod and node, with history charts</li>
+                <li>Details, containers, YAML, events and metadata in a side panel</li>
+                <li>Follow links between objects: pod → ReplicaSet → Deployment</li>
+                <li>Several clusters side by side in one view</li>
+              </ul>
+            </div>
+            <figure class="shot">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/img/pod-details.jpg" width="1280" height="800" alt="Pods table with a details panel showing CPU and memory charts, containers and pod details" />
+            </figure>
+          </article>
+
+          <article class="row">
+            <div class="row-text">
+              <p class="eyebrow">Logs</p>
+              <h2>Logs you can actually read</h2>
+              <p>Stream one pod or a whole workload. K8sDesk understands JSON logs, counts lines by level, and lets you jump to the errors.</p>
+              <ul class="ticks">
+                <li>Multiple pods and containers in one stream</li>
+                <li>Level counts you can click: errors, warnings, info, debug</li>
+                <li>Compact, Expanded and YAML layouts for JSON lines, with foldable fields</li>
+                <li>Search with plain text or regex; wrap, timestamps, pause, clear and download</li>
+                <li>Logs from the previous container after a crash</li>
+              </ul>
+            </div>
+            <figure class="shot">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/img/logs.jpg" width="1280" height="800" alt="Log viewer docked under the pods table, with error and warning counts and JSON log lines" />
+            </figure>
+          </article>
+
+          <article class="row row-flip">
+            <div class="row-text">
+              <p class="eyebrow">YAML and actions</p>
+              <h2>Change things without leaving the app</h2>
+              <p>Open the live object, edit it and apply. If someone else changed it in the meantime, K8sDesk tells you instead of overwriting their work.</p>
+              <ul class="ticks">
+                <li>Syntax-highlighted YAML editor with copy and download</li>
+                <li>Scale, rollout restart, delete, suspend and resume</li>
+                <li>Cordon, uncordon and drain nodes — evictions respect PodDisruptionBudgets</li>
+                <li>Run a CronJob now</li>
+                <li>Select several rows and act on them together</li>
+              </ul>
+            </div>
+            <figure class="shot">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/img/yaml.jpg" width="1280" height="800" alt="YAML tab of a pod with Edit, Copy and Download buttons" />
+            </figure>
+          </article>
+        </div>
+      </section>
+
+      <!-- Inside the container / networking cards -->
+      <section class="cards-band">
+        <div class="wrap">
+          <p class="eyebrow">Inside the container, and out to your laptop</p>
+          <h2 class="band-title">The kubectl commands you look up every time, as buttons</h2>
+          <div class="cards">
+            <div class="card">
+              <span class="kbd-tag"><kbd>S</kbd></span>
+              <h3>Shell</h3>
+              <p>A real terminal in any container: bash with sh fallback, resize, container picker and reconnect.</p>
+              <code class="was">kubectl exec -it … -- sh</code>
+            </div>
+            <div class="card">
+              <span class="kbd-tag"><kbd>B</kbd></span>
+              <h3>File browser</h3>
+              <p>Browse a container's files, preview and edit text, upload by drag and drop, download files or whole folders.</p>
+              <code class="was">kubectl cp …</code>
+            </div>
+            <div class="card">
+              <span class="kbd-tag"><kbd>F</kbd></span>
+              <h3>Port forward</h3>
+              <p>Forward a pod or service to localhost and open it in the browser. Forward every service in a namespace in one go.</p>
+              <code class="was">kubectl port-forward …</code>
+            </div>
+            <div class="card">
+              <span class="kbd-tag">Debug</span>
+              <h3>Debug container</h3>
+              <p>Attach a toolbox container to a running pod — for images that ship without a shell.</p>
+              <code class="was">kubectl debug -it … --image=…</code>
+            </div>
+            <div class="card">
+              <span class="kbd-tag">mirrord</span>
+              <h3>Cluster traffic to localhost</h3>
+              <p>Send a pod's incoming traffic to the app running on your Mac, with mirrord or Telepresence. Steal it, or mirror a copy.</p>
+              <code class="was">mirrord port-forward -R …</code>
+            </div>
+            <div class="card">
+              <span class="kbd-tag">Helm</span>
+              <h3>Helm releases and CRDs</h3>
+              <p>See what's installed, at which chart and app version, and browse any custom resource like a built-in kind.</p>
+              <code class="was">helm list -A</code>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dark band: AI + keyboard -->
+      <section class="dark">
+        <div class="wrap">
+          <article id="assistant" class="row">
+            <div class="row-text">
+              <p class="eyebrow">AI assistant</p>
+              <h2>Ask why it's broken. Bring your own agent.</h2>
+              <p>The assistant reads resources, events and logs in the clusters you have open and explains what it finds, with the evidence. Use the agent and login you already have.</p>
+              <ul class="ticks">
+                <li>Works with Claude Code, Codex, Gemini CLI, Goose, OpenCode — or any agent that speaks the Agent Client Protocol</li>
+                <li><b>Diagnose with AI</b> on any failing pod or workload</li>
+                <li>Every change asks for your approval first</li>
+                <li>Secret values are redacted; K8sDesk stores no API keys</li>
+                <li>Optional. Nothing is sent anywhere unless you set an agent up</li>
+              </ul>
+            </div>
+            <figure class="shot shot-dark">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/img/assistant.jpg" width="1280" height="800" alt="Assistant panel explaining why a pod is in CrashLoopBackOff, with log evidence, a likely cause and next steps" />
+              <figcaption>Demo data.</figcaption>
+            </figure>
+          </article>
+
+          <article class="row row-flip">
+            <div class="row-text">
+              <p class="eyebrow">Keyboard first</p>
+              <h2>Everything is two keys away</h2>
+              <p>Jump to any resource in any open cluster from the command palette, then act on it without reaching for the mouse. Every shortcut can be changed.</p>
+              <dl class="keys">
+                <div><dt><kbd>⌘</kbd><kbd>K</kbd></dt><dd>Command palette</dd></div>
+                <div><dt><kbd>/</kbd></dt><dd>Filter the list</dd></div>
+                <div><dt><kbd>J</kbd><kbd>K</kbd></dt><dd>Move up and down</dd></div>
+                <div><dt><kbd>L</kbd></dt><dd>Logs</dd></div>
+                <div><dt><kbd>S</kbd></dt><dd>Shell</dd></div>
+                <div><dt><kbd>B</kbd></dt><dd>Files</dd></div>
+                <div><dt><kbd>E</kbd></dt><dd>YAML</dd></div>
+                <div><dt><kbd>F</kbd></dt><dd>Port forward</dd></div>
+                <div><dt><kbd>⌘</kbd><kbd>I</kbd></dt><dd>AI assistant</dd></div>
+                <div><dt><kbd>⌘</kbd><kbd>J</kbd></dt><dd>Dock</dd></div>
+                <div><dt><kbd>G</kbd><kbd>P</kbd></dt><dd>Go to Pods</dd></div>
+                <div><dt><kbd>?</kbd></dt><dd>All shortcuts</dd></div>
+              </dl>
+            </div>
+            <figure class="shot shot-dark">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <img loading="lazy" src="assets/img/palette.jpg" width="1280" height="800" alt="Command palette searching for 'check' and listing matching namespaces, pods, deployments and services" />
+            </figure>
+          </article>
+        </div>
+      </section>
+
+      <!-- Everything -->
+      <section id="everything" class="everything">
+        <div class="wrap">
+          <p class="eyebrow">Everything in K8sDesk</p>
+          <h2 class="band-title">The full list</h2>
+          <div class="grid">
+            <div class="group">
+              <h3>Clusters</h3>
+              <ul>
+                <li>Reads <code>$KUBECONFIG</code> or <code>~/.kube/config</code>, merged like kubectl</li>
+                <li>Tokens, client certificates and exec sign-in plugins</li>
+                <li>Cluster cards with nodes, pods, namespaces, issues, CPU and memory</li>
+                <li>View several clusters together</li>
+                <li>Namespace picker; load one namespace or all</li>
+                <li>Works with partial RBAC — kinds you can't list are skipped and named</li>
+              </ul>
+            </div>
+            <div class="group">
+              <h3>Overview</h3>
+              <ul>
+                <li>Nodes ready, pods healthy, workloads available</li>
+                <li>Needs attention: crashing, OOM risk, degraded, node pressure</li>
+                <li>Capacity: used, requested and limits</li>
+                <li>Restart hotspots and warnings</li>
+                <li>Recent changes</li>
+                <li>Config hygiene checks</li>
+              </ul>
+            </div>
+            <div class="group">
+              <h3>Workloads</h3>
+              <ul>
+                <li>Pods, Deployments, StatefulSets, DaemonSets, ReplicaSets</li>
+                <li>Jobs and CronJobs</li>
+                <li>HPA, and KEDA Scaled Objects and Scaled Jobs</li>
+                <li>Pod status explained: CrashLoopBackOff, ImagePullBackOff, Pending and more</li>
+                <li>CPU and memory with history, when metrics-server is installed</li>
+              </ul>
+            </div>
+            <div class="group">
+              <h3>Networking, config and storage</h3>
+              <ul>
+                <li>Services, Endpoints, Endpoint Slices</li>
+                <li>Ingresses, Ingress Classes, Network Policies</li>
+                <li>ConfigMaps and Secrets, with where they're used</li>
+                <li>PVCs, PVs, Storage Classes, Volume Attachments</li>
+                <li>CSI Drivers, Nodes and Storage Capacities</li>
+              </ul>
+            </div>
+            <div class="group">
+              <h3>Cluster and access</h3>
+              <ul>
+                <li>Nodes, Namespaces, Events</li>
+                <li>Service Accounts</li>
+                <li>Roles, Cluster Roles and their bindings</li>
+                <li>Custom Resource Definitions and their objects</li>
+                <li>Helm releases, read from the cluster</li>
+              </ul>
+            </div>
+            <div class="group">
+              <h3>Logs</h3>
+              <ul>
+                <li>Live stream, multi-pod and multi-container</li>
+                <li>Level counts and filtering</li>
+                <li>Compact, Expanded and YAML layouts for JSON</li>
+                <li>Text and regex search, find in page</li>
+                <li>Wrap, timestamps, pause, clear, download</li>
+                <li>Previous container logs</li>
+              </ul>
+            </div>
+            <div class="group">
+              <h3>Shell and files</h3>
+              <ul>
+                <li>Interactive terminal in any container</li>
+                <li>Debug containers for images without a shell</li>
+                <li>File browser with preview and edit</li>
+                <li>Upload, download, rename, delete, new folder</li>
+                <li>Download a folder as an archive</li>
+              </ul>
+            </div>
+            <div class="group">
+              <h3>Edit and act</h3>
+              <ul>
+                <li>YAML view, edit and apply, with conflict detection</li>
+                <li>Scale, rollout restart, delete</li>
+                <li>Suspend and resume; run a CronJob now</li>
+                <li>Cordon, uncordon and drain</li>
+                <li>Bulk actions on selected rows</li>
+              </ul>
+            </div>
+            <div class="group">
+              <h3>Local development</h3>
+              <ul>
+                <li>Port-forward pods and services</li>
+                <li>Forward all services in a namespace</li>
+                <li>Open a forward in the browser</li>
+                <li>Send cluster traffic to localhost with mirrord or Telepresence</li>
+                <li>Sessions page with the exact command, output and one-click restart</li>
+              </ul>
+            </div>
+            <div class="group">
+              <h3>AI assistant</h3>
+              <ul>
+                <li>Any Agent Client Protocol agent</li>
+                <li>Presets for Claude Code, Codex, Gemini CLI, Goose, OpenCode</li>
+                <li>Reads resources, events and logs</li>
+                <li>Diagnose with AI from any failing object</li>
+                <li>Approval before every change</li>
+                <li>Model picker when the agent offers one</li>
+              </ul>
+            </div>
+            <div class="group">
+              <h3>Getting around</h3>
+              <ul>
+                <li>Command palette across all open clusters</li>
+                <li>Keyboard shortcuts for everything, all customisable</li>
+                <li>Pin the kinds you use most</li>
+                <li>Dock for logs and terminals, resizable panels</li>
+                <li>Light and dark themes</li>
+                <li>Choose your UI and log fonts; zoom the whole interface</li>
+              </ul>
+            </div>
+            <div class="group">
+              <h3>App</h3>
+              <ul>
+                <li>Native Mac app, about 14 MB to download</li>
+                <li>Apple Silicon and Intel</li>
+                <li>Updates itself, with signed updates</li>
+                <li>One-click diagnostics report for bug reports, with credentials scrubbed</li>
+                <li>No account, no telemetry service to sign in to</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Plans -->
+      <section id="plans" class="plans">
+        <div class="wrap">
+          <p class="eyebrow">Plans</p>
+          <h2 class="band-title">Free while K8sDesk is in early access</h2>
+          <div class="plan-cards">
+            <div class="plan plan-now">
+              <p class="plan-name">Early access</p>
+              <p class="plan-price">Free</p>
+              <p class="plan-note">Everything on this page, on as many clusters as you like.</p>
+              <a class="btn btn-ink" data-download href="https://github.com/k8sdesk/k8sdesk/releases/latest/download/K8sDesk_universal.dmg">Download for Mac</a>
+            </div>
+            <div class="plan">
+              <p class="plan-name">Pro</p>
+              <p class="plan-price">Coming later</p>
+              <p class="plan-note">A paid plan is planned. Pricing and what it includes aren't decided yet — tell us what you'd pay for.</p>
+              <a class="btn btn-ghost" href="https://github.com/k8sdesk/k8sdesk/issues/new/choose">Share feedback</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Install -->
+      <section id="install" class="install">
+        <div class="wrap">
+          <p class="eyebrow">Install</p>
+          <h2 class="band-title">Running in a minute</h2>
+          <ol class="steps">
+            <li>
+              <h3>Download</h3>
+              <p>Get <a data-download href="https://github.com/k8sdesk/k8sdesk/releases/latest/download/K8sDesk_universal.dmg">K8sDesk_universal.dmg</a>, open it and drag K8sDesk into Applications.</p>
+            </li>
+            <li>
+              <h3>Allow it once</h3>
+              <p>On first launch macOS says it can't verify the app. Open <b>System Settings → Privacy &amp; Security</b> and click <b>Open Anyway</b>.</p>
+            </li>
+            <li>
+              <h3>Pick a cluster</h3>
+              <p>K8sDesk lists the contexts in your kubeconfig. Click one to open it. Updates install themselves from then on.</p>
+            </li>
+          </ol>
+          <p class="fine">Prefer the terminal for step 2? <code>xattr -dr com.apple.quarantine /Applications/K8sDesk.app</code></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot-in">
+        <a class="brand" href="#top"><img src="assets/icon.svg" width="26" height="26" alt="" /><span>K8sDesk</span></a>
+        <nav aria-label="Footer">
+          <a href="https://github.com/k8sdesk/k8sdesk/releases">Releases</a>
+          <a href="https://github.com/k8sdesk/k8sdesk/issues/new/choose">Report an issue</a>
+          <a href="https://github.com/k8sdesk/k8sdesk">GitHub</a>
+        </nav>
+        <p>© <span data-year>2026</span> K8sDesk. Kubernetes is a registered trademark of The Linux Foundation.</p>
+      </div>
+    </footer>
+
+    <script src="main.js" defer></script>
+  </body>
+</html>
