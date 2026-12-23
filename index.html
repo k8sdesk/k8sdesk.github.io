@@ -111,7 +111,7 @@
                 <li>Live CPU and memory per pod and node, with history charts</li>
                 <li>Details, containers, YAML, events and metadata in a side panel</li>
                 <li>Follow links between objects: pod → ReplicaSet → Deployment</li>
-                <li><b>Image column on pods</b> — check which tag is running right after a deploy</li>
+                <li><b>Image column on pods</b> — check which tag is running right after a deploy. A long tag keeps its start and end, and pointing at it shows every container's full image with a Copy button</li>
                 <li>Choose the columns each table shows; your choice is kept per kind</li>
                 <li>Open several clusters and switch between them from the top bar</li>
               </ul>
@@ -275,7 +275,8 @@
               <p>The assistant reads resources, events and logs in the clusters you have open and explains what it finds, with the evidence. Use the agent and login you already have.</p>
               <ul class="ticks">
                 <li>Works with Claude, Codex, Gemini CLI, Cursor, GitHub Copilot, goose, OpenCode — or any agent that speaks the Agent Client Protocol</li>
-                <li><b>Add an agent</b> from the ACP registry in Settings: search it, add it, done. Agents that are downloads are checked against the registry's checksum when it lists one</li>
+                <li><b>Add an agent</b> from the ACP registry in Settings: search it, add it, done</li>
+                <li>Where the registry has a Mac build, K8sDesk downloads the agent into its own folder and checks it against the registry's checksum — no Node or npm needed. It tells you when a newer version is out and updates it in one click</li>
                 <li>Mode, model and effort under the message box, whatever your agent offers</li>
                 <li>Paste or attach a screenshot, and answer the agent's questions from a card</li>
                 <li>Signed out? The agent's own sign-in options show in the panel, and your message goes once you're in</li>
@@ -356,6 +357,7 @@
                 <li>HPA, and KEDA Scaled Objects and Scaled Jobs</li>
                 <li>Pod status explained: CrashLoopBackOff, ImagePullBackOff, Pending and more</li>
                 <li>Pod images in the table, with a count for extra containers</li>
+                <li>Hover card with each container's full image; show long values shortened or in full</li>
                 <li>CPU and memory with history, when metrics-server is installed</li>
               </ul>
             </div>
@@ -425,7 +427,8 @@
               <h3>AI assistant</h3>
               <ul>
                 <li>Any Agent Client Protocol agent</li>
-                <li>Add agents from the ACP registry: npx, uvx or a download</li>
+                <li>Add agents from the ACP registry</li>
+                <li>Agents kept in K8sDesk's own folder, checksum-verified, with update notices; npx and uvx as fallbacks</li>
                 <li>Mode, model and effort pickers when the agent offers them</li>
                 <li>Images in messages; question cards from the agent</li>
                 <li>Sign-in from the panel, with the agent's own methods</li>
