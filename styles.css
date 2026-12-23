@@ -71,6 +71,8 @@ code { background: rgba(60, 50, 40, 0.07); border-radius: 5px; padding: 0.1em 0.
 .shot-bar { display: flex; gap: 7px; align-items: center; height: 30px; padding: 0 12px; background: var(--surface-2); border-bottom: 1px solid var(--border); }
 .shot-bar i { width: 10px; height: 10px; border-radius: 50%; background: var(--border-strong); }
 .shot img { width: 100%; }
+/* Two screenshots for one feature row, one above the other. */
+.shots { display: grid; gap: 1.25rem; min-width: 0; }
 .shot figcaption { padding: 0.45rem 0.8rem; font-size: 0.75rem; color: var(--night-muted); background: var(--night-surface); border-top: 1px solid var(--night-border); }
 .shot-hero { margin: 3.25rem auto -7rem; max-width: 1040px; position: relative; z-index: 1; }
 .shot-dark { background: var(--night-surface); border-color: var(--night-border); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); }
