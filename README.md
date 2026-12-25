@@ -7,7 +7,7 @@ Plain HTML, CSS and one small script — no build step. Pushing to `main` publis
 - `index.html` — the page
 - `styles.css` — styles; the palette matches the app
 - `main.js` — shows the latest release version next to the download button, and the "Manage subscription" link
-- `config.js` — the site's settings (there is no build step, so no environment variables): the Dodo business id for the "Manage subscription" link in the footer. Empty hides the link
+- `config.js` — the site's settings (there is no build step, so no environment variables): Dodo product ids for the buy buttons and the business id for the "Manage subscription" link. It holds two sets: the published one, empty until live mode is ready, and a test-mode one used only when the page is opened on `localhost`
 - `assets/img/` — app screenshots (1280×800, taken from the app's demo mode)
 
 Preview locally:

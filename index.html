@@ -15,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=4" />
+    <link rel="stylesheet" href="styles.css?v=5" />
   </head>
   <body>
     <header class="nav">
@@ -52,7 +52,7 @@
             </a>
             <a class="btn btn-ghost" href="#features">See what it does</a>
           </div>
-          <p class="meta"><span data-version>Latest release</span> · Apple Silicon and Intel · macOS 11 or later · Free during early access</p>
+          <p class="meta"><span data-version>Latest release</span> · Apple Silicon and Intel · macOS 11 or later · Free to use</p>
 
           <figure class="shot shot-hero">
             <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -473,21 +473,76 @@
       <section id="plans" class="plans">
         <div class="wrap">
           <p class="eyebrow">Plans</p>
-          <h2 class="band-title">Free while K8sDesk is in early access</h2>
+          <h2 class="band-title">Free to start. Pay when you need more.</h2>
           <div class="plan-cards">
+            <div class="plan">
+              <p class="plan-name">Free</p>
+              <p class="plan-price">$0 <span>forever</span></p>
+              <p class="plan-note">No account, no card.</p>
+              <ul class="plan-list">
+                <li>Clusters up to 20 nodes</li>
+                <li>Logs, shells and port forwards</li>
+                <li>YAML editing and resource actions</li>
+                <li>Light theme</li>
+              </ul>
+              <div class="plan-buy">
+                <a class="btn btn-ghost" data-download href="https://github.com/k8sdesk/k8sdesk/releases/latest/download/K8sDesk_universal.dmg">Download for Mac</a>
+              </div>
+            </div>
             <div class="plan plan-now">
-              <p class="plan-name">Early access</p>
-              <p class="plan-price">Free</p>
-              <p class="plan-note">Everything on this page, on as many clusters as you like.</p>
-              <a class="btn btn-ink" data-download href="https://github.com/k8sdesk/k8sdesk/releases/latest/download/K8sDesk_universal.dmg">Download for Mac</a>
+              <p class="plan-name">Individual</p>
+              <p class="plan-price">$6 <span>/month</span></p>
+              <p class="plan-note">or $79 once, for life</p>
+              <ul class="plan-list">
+                <li>Clusters of any size</li>
+                <li>mirrord and Telepresence</li>
+                <li>Debug containers</li>
+                <li>AI assistant</li>
+                <li>Log formatting</li>
+                <li>Dark theme</li>
+                <li>Custom keyboard shortcuts</li>
+                <li>1 machine</li>
+              </ul>
+              <div class="plan-buy">
+                <a class="btn btn-ink" data-buy="monthly" hidden rel="noopener" href="#">Subscribe monthly</a>
+                <a class="btn btn-ghost" data-buy="lifetime" hidden rel="noopener" href="#">Buy for life</a>
+              </div>
             </div>
             <div class="plan">
-              <p class="plan-name">Pro</p>
-              <p class="plan-price">Coming later</p>
-              <p class="plan-note">A paid plan is planned. Pricing and what it includes aren't decided yet — tell us what you'd pay for.</p>
-              <a class="btn btn-ghost" href="https://github.com/k8sdesk/k8sdesk/issues/new/choose">Share feedback</a>
+              <p class="plan-name">Team</p>
+              <p class="plan-price">$59 <span>/seat/year</span></p>
+              <p class="plan-note">One bill, a key for each seat</p>
+              <ul class="plan-list">
+                <li>Clusters of any size</li>
+                <li>mirrord and Telepresence</li>
+                <li>Debug containers</li>
+                <li>AI assistant</li>
+                <li>Log formatting</li>
+                <li>Dark theme</li>
+                <li>Custom keyboard shortcuts</li>
+                <li>1 machine per seat</li>
+              </ul>
+              <div class="plan-buy">
+                <div class="seats" data-seats data-seat-price="59" hidden>
+                  <div class="seats-row">
+                    <label for="seat-count">Seats</label>
+                    <div class="stepper">
+                      <button type="button" data-seat-step="-1" aria-label="Fewer seats">−</button>
+                      <input id="seat-count" inputmode="numeric" value="5" autocomplete="off" />
+                      <button type="button" data-seat-step="1" aria-label="More seats">+</button>
+                    </div>
+                  </div>
+                  <div class="seats-row">
+                    <span>Total</span>
+                    <b data-seat-total>$295/year</b>
+                  </div>
+                </div>
+                <a class="btn btn-ink" data-buy="team" hidden rel="noopener" href="#">Subscribe</a>
+                <p class="plan-more">100+ seats? <a href="mailto:shubhamdogra076@gmail.com?subject=K8sDesk%20Team%20for%20more%20than%20100%20seats">Contact us</a></p>
+              </div>
             </div>
           </div>
+          <p class="fine" data-buy-note hidden>Checkout is handled by Dodo Payments. Your licence key arrives by email: paste it in K8sDesk under Settings → Licence. Monthly plans can be cancelled anytime; lifetime purchases are refundable within 14 days.</p>
         </div>
       </section>
 
@@ -528,7 +583,7 @@
       </div>
     </footer>
 
-    <script src="config.js?v=1" defer></script>
-    <script src="main.js?v=4" defer></script>
+    <script src="config.js?v=3" defer></script>
+    <script src="main.js?v=6" defer></script>
   </body>
 </html>
