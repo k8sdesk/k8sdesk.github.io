@@ -208,7 +208,9 @@ code { background: rgba(60, 50, 40, 0.07); border-radius: 5px; padding: 0.1em 0.
 .doc h1 { font-size: clamp(2rem, 4vw, 2.6rem); letter-spacing: -0.03em; line-height: 1.15; color: var(--ink); }
 .doc-date { margin-top: 0.5rem; font-size: 0.875rem; color: var(--muted); }
 .doc h2 { margin-top: 2.5rem; font-size: 1.2rem; letter-spacing: -0.01em; color: var(--ink); }
-.doc p, .doc ul { margin-top: 0.9rem; }
-.doc ul { padding-left: 1.2rem; display: grid; gap: 0.45rem; list-style: disc; }
+.doc p, .doc ul, .doc ol { margin-top: 0.9rem; }
+.doc ul, .doc ol { padding-left: 1.2rem; display: grid; gap: 0.45rem; }
+.doc ul { list-style: disc; }
+.doc ol { list-style: decimal; }
 .doc li::marker { color: var(--accent-strong); }
 .plans .fine + .fine { margin-top: 0.4rem; }
