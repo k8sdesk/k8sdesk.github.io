@@ -8,7 +8,7 @@ const SITE_CONFIG = (() => {
 })();
 
 // "Manage subscription": Dodo's customer portal, where a customer signs in with the email they paid
-// with to cancel, change the payment method, download invoices or find their licence keys. Shown
+// with to cancel, change the payment method, download invoices or find their license keys. Shown
 // only when config.js has the business id.
 (() => {
   const { businessId = "", dodoMode = "live" } = SITE_CONFIG;
@@ -21,7 +21,7 @@ const SITE_CONFIG = (() => {
 })();
 
 // Buy buttons: each opens Dodo's checkout for its product. Team is sold by the seat, so its link
-// carries the seat count as the quantity and Dodo sends one licence key per seat. A plan whose
+// carries the seat count as the quantity and Dodo sends one license key per seat. A plan whose
 // product id is missing from config.js keeps its card and shows no button.
 (() => {
   const cfg = SITE_CONFIG;
