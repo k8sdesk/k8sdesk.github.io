@@ -168,7 +168,7 @@ code { background: rgba(60, 50, 40, 0.07); border-radius: 5px; padding: 0.1em 0.
 .foot { background: var(--night); color: var(--night-muted); padding: 2.5rem 0; font-size: 0.875rem; }
 .foot-in { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; }
 .foot .brand { color: var(--night-text); }
-.foot nav { display: flex; gap: 1.5rem; }
+.foot nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
 .foot a { color: var(--night-muted); text-decoration: none; }
 .foot a:hover { color: #fff; }
 .foot p { margin-left: auto; font-size: 0.8rem; }
@@ -201,3 +201,14 @@ code { background: rgba(60, 50, 40, 0.07); border-radius: 5px; padding: 0.1em 0.
 @media (max-width: 960px) {
   .plan-cards { grid-template-columns: 1fr; max-width: 30rem; }
 }
+
+/* Policy pages: refund, privacy, copyright */
+.doc { padding: 4rem 0 5rem; }
+.doc .wrap { max-width: calc(44rem + 3rem); }
+.doc h1 { font-size: clamp(2rem, 4vw, 2.6rem); letter-spacing: -0.03em; line-height: 1.15; color: var(--ink); }
+.doc-date { margin-top: 0.5rem; font-size: 0.875rem; color: var(--muted); }
+.doc h2 { margin-top: 2.5rem; font-size: 1.2rem; letter-spacing: -0.01em; color: var(--ink); }
+.doc p, .doc ul { margin-top: 0.9rem; }
+.doc ul { padding-left: 1.2rem; display: grid; gap: 0.45rem; list-style: disc; }
+.doc li::marker { color: var(--accent-strong); }
+.plans .fine + .fine { margin-top: 0.4rem; }
