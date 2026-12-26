@@ -6,12 +6,12 @@ window.K8SDESK_CONFIG = {
   // "live", or "test" to send the buy buttons and the portal link to Dodo's test mode.
   dodoMode: "live",
   // Dodo product ids (pdt_…) for that mode. A plan with no id shows its card without a buy button.
-  productMonthly: "",
-  productLifetime: "",
-  productTeam: "",
+  productMonthly: "pdt_0NuuVv0BR8RbwV5ZLpsZ1",
+  productLifetime: "pdt_0NuuVoBIqhSlwGYIHH7Ow",
+  productTeam: "pdt_0NuuViVR5EfrNtroPMU2z",
   // Dodo business id (bus_…). With it set, the footer shows "Manage subscription", which opens
   // Dodo's customer portal. Empty: no link.
-  businessId: "",
+  businessId: "bus_0NuqDxaodIQXUkecI41RR",
 };
 
 // The site opened on this computer (localhost) uses these instead: Dodo's test mode and its
