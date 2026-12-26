@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy policy — K8sDesk</title>
+    <meta name="description" content="What K8sDesk and this website collect, and what stays on your computer." />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=7" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap nav-in">
+        <a class="brand" href="./" aria-label="K8sDesk home">
+          <img src="assets/icon.svg" width="30" height="30" alt="" />
+          <span>K8sDesk</span>
+        </a>
+        <nav class="nav-links" aria-label="Sections">
+          <a href="./#features">Features</a>
+          <a href="./#plans">Plans</a>
+        </nav>
+        <a class="btn btn-ink btn-sm" data-download href="https://github.com/k8sdesk/k8sdesk/releases/latest/download/K8sDesk_universal.dmg">Download</a>
+      </div>
+    </header>
+
+    <main class="doc">
+      <div class="wrap">
+        <h1>Privacy policy</h1>
+        <p class="doc-date">Last updated 25 December 2026</p>
+        <p>K8sDesk is a desktop app. Your clusters, your kubeconfig and what you look at in the app stay on your computer. This page lists the few things that do leave it, and what we keep.</p>
+
+        <h2>The app</h2>
+        <ul>
+          <li><b>Your clusters.</b> K8sDesk talks to your Kubernetes clusters directly from your computer, using your kubeconfig. Cluster data, logs, secrets and YAML are not sent to us.</li>
+          <li><b>No analytics.</b> The app has no usage tracking, crash reporting or advertising.</li>
+          <li><b>Updates.</b> The app checks GitHub for a newer version and downloads it from there. GitHub sees your IP address, as it does for any download.</li>
+          <li><b>AI assistant.</b> It is off until you set up an agent. What you send to an agent goes to that agent's provider, under their terms, not to us.</li>
+        </ul>
+
+        <h2>License keys</h2>
+        <p>On the Free plan the app sends us nothing. If you enter a license key, the app sends these to our license service when you activate the key, and again about once a day:</p>
+        <ul>
+          <li>the license key;</li>
+          <li>a device id, which is a one-way hash of your computer's machine identifier. It cannot be turned back into the identifier;</li>
+          <li>a general description of the device, such as "K8sDesk on Mac (aarch64)".</li>
+        </ul>
+        <p>We keep:</p>
+        <ul>
+          <li>a hash of the license key, not the key itself;</li>
+          <li>the plan, and the payment provider's ids for the license, product and customer;</li>
+          <li>the email address on the purchase;</li>
+          <li>the device id and description, and when the key was first and last used on it.</li>
+        </ul>
+        <p>We use this only to check that a key is valid and how many computers it is used on. It is stored with Cloudflare, which runs the license service.</p>
+
+        <h2>Payments</h2>
+        <p>Payments are taken by Dodo Payments, the merchant of record. They collect your name, email address, billing address and payment details, and their privacy policy covers that. We do not receive your card or bank details.</p>
+
+        <h2>This website</h2>
+        <ul>
+          <li>It sets no cookies and has no analytics.</li>
+          <li>It is hosted on GitHub Pages, loads its fonts from Google Fonts, and asks GitHub for the latest version number. Each of them sees your IP address when your browser makes that request.</li>
+        </ul>
+
+        <h2>Email</h2>
+        <p>If you write to us, we keep the conversation so that we can reply and refer back to it.</p>
+
+        <h2>Sharing</h2>
+        <p>We do not sell personal data or share it for advertising. The companies named on this page handle it only to provide their part of the service.</p>
+
+        <h2>Your choices</h2>
+        <ul>
+          <li><b>Remove a device.</b> "Remove from this machine" in Settings → License deletes that device's record.</li>
+          <li><b>See or delete your data.</b> Write to <a href="mailto:shubhamdogra076@gmail.com">shubhamdogra076@gmail.com</a> and we will send you what we hold, or delete it. Deleting a license record stops the key from working.</li>
+          <li><b>Payment records.</b> Dodo Payments keeps invoices and payment records for as long as the law requires.</li>
+        </ul>
+
+        <h2>Changes and contact</h2>
+        <p>If this policy changes, the new version is published here with a new date. Questions go to <a href="mailto:shubhamdogra076@gmail.com">shubhamdogra076@gmail.com</a>.</p>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot-in">
+        <a class="brand" href="./"><img src="assets/icon.svg" width="26" height="26" alt="" /><span>K8sDesk</span></a>
+        <nav aria-label="Footer">
+          <a data-portal hidden rel="noopener" href="#">Manage subscription</a>
+          <a href="refund.html">Refunds</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="copyright.html">Copyright</a>
+          <a href="https://github.com/k8sdesk/k8sdesk/releases">Releases</a>
+          <a href="https://github.com/k8sdesk/k8sdesk/issues/new/choose">Report an issue</a>
+          <a href="https://github.com/k8sdesk/k8sdesk">GitHub</a>
+        </nav>
+        <p>© <span data-year>2026</span> K8sDesk. Kubernetes is a registered trademark of The Linux Foundation.</p>
+      </div>
+    </footer>
+
+    <script src="config.js?v=3" defer></script>
+    <script src="main.js?v=6" defer></script>
+  </body>
+</html>
